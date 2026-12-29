@@ -9534,12 +9534,6 @@
 		(uuid "2325ded2-27b1-4fcd-b720-2e3882f5f50c")
 	)
 	(junction
-		(at 116.84 34.29)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "23450b9a-bf5a-49da-8a94-5d4b1bf5ca26")
-	)
-	(junction
 		(at 245.11 36.83)
 		(diameter 1.016)
 		(color 0 0 0 0)
@@ -10393,16 +10387,6 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 31.75) (xy 116.84 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4655c665-3084-4c6f-ba67-73dd9c743fd4")
-	)
-	(wire
-		(pts
 			(xy 151.13 49.53) (xy 157.48 49.53)
 		)
 		(stroke
@@ -10803,7 +10787,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 34.29) (xy 116.84 36.83)
+			(xy 116.84 31.75) (xy 116.84 36.83)
 		)
 		(stroke
 			(width 0)
@@ -11660,16 +11644,6 @@
 			(type default)
 		)
 		(uuid "e00a2f86-cd3b-4cbd-ae96-212bdfa9815c")
-	)
-	(wire
-		(pts
-			(xy 116.84 34.29) (xy 123.19 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e051aed6-f181-4d79-a8d5-60426d2bfef8")
 	)
 	(wire
 		(pts
@@ -14081,7 +14055,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 115.57 40.64 90)
 			(hide yes)
 			(show_name no)
@@ -14646,139 +14620,6 @@
 			(project "PhotoNAS"
 				(path "/010e49dd-3007-42ec-bc08-5b92dddf0da3/00423750-2533-4625-8f1f-bda7c06241bb"
 					(reference "#PWR065")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 123.19 34.29 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "60023c16-e856-4305-b544-d9c35523b0d9")
-		(property "Reference" "TP1"
-			(at 124.46 38.1 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 121.92 35.56 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_2.0x2.0mm"
-			(at 123.19 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 123.19 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 123.19 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field4" "nf"
-			(at 123.19 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field5" "nf"
-			(at 123.19 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field6" "nf"
-			(at 123.19 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field7" "nf"
-			(at 123.19 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Description" "Test point"
-			(at 123.19 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "022b86c3-ad65-48cb-a4b1-efd74fcbacbc")
-		)
-		(instances
-			(project "PhotoNAS"
-				(path "/010e49dd-3007-42ec-bc08-5b92dddf0da3/00423750-2533-4625-8f1f-bda7c06241bb"
-					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -17733,7 +17574,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 165.735 136.525 90)
 			(hide yes)
 			(show_name no)
