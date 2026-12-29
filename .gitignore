@@ -1,0 +1,18 @@
+# KiCad local preferences, locks and recovery files
+*.kicad_prl
+*.lck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups/
+_autosave-*
+_saved_*
+fp-info-cache
+*.kicad_pro-bak
+.history/
+.history_trim/
+
+# Local exports and scratch work
+/tmp/
+*.log
+Thumbs.db
+.DS_Store

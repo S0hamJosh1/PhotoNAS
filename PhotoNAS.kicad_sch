@@ -1,0 +1,1189 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "010e49dd-3007-42ec-bc08-5b92dddf0da3")
+	(paper "A4")
+	(title_block
+		(title "PhotoNAS | hierarchical signal interconnect")
+		(rev "V1")
+		(company "PhotoNAS")
+	)
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 71.12 80.645) (xy 106.68 80.645)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0155b025-6a68-41a8-b026-bfab72536010")
+	)
+	(wire
+		(pts
+			(xy 160.02 146.05) (xy 195.58 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "160666b4-50a7-4827-b6c2-9cced7cb824c")
+	)
+	(wire
+		(pts
+			(xy 71.12 127) (xy 106.68 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1fd9778f-9be4-46a8-94f3-c3467be6ba07")
+	)
+	(wire
+		(pts
+			(xy 217.805 66.04) (xy 217.805 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26928cd5-4856-44ed-b74c-07d7c48f9c44")
+	)
+	(wire
+		(pts
+			(xy 71.12 74.93) (xy 106.68 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d1a660f-46f4-4ae5-b447-7ab26f56870c")
+	)
+	(wire
+		(pts
+			(xy 71.12 92.075) (xy 106.68 92.075)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32cdd896-c383-4697-a356-28d049edd04b")
+	)
+	(wire
+		(pts
+			(xy 226.695 66.04) (xy 226.695 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4561bc57-ca18-47c6-98ae-b30d1b7df1cb")
+	)
+	(wire
+		(pts
+			(xy 160.02 36.83) (xy 195.58 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c7bbbf9-d488-4594-91d6-21650a7c8d27")
+	)
+	(wire
+		(pts
+			(xy 71.12 86.36) (xy 106.68 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "544990cc-437f-407e-9792-6d0bcd38c2dd")
+	)
+	(wire
+		(pts
+			(xy 235.585 66.04) (xy 235.585 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56d7eaa9-7c99-419d-90a5-1f80cf891bf9")
+	)
+	(wire
+		(pts
+			(xy 160.02 113.665) (xy 195.58 113.665)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "579e97c1-08ea-44d0-a9fc-d198a6ef2cc1")
+	)
+	(wire
+		(pts
+			(xy 160.02 101.6) (xy 195.58 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57ba9387-a463-470f-b435-719c0b00d10f")
+	)
+	(wire
+		(pts
+			(xy 160.02 151.13) (xy 195.58 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59de1e9b-3a8b-40f0-8a7e-bc93e10aa074")
+	)
+	(wire
+		(pts
+			(xy 71.12 36.83) (xy 106.68 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61c0a083-84aa-429a-a084-adba75515cd5")
+	)
+	(wire
+		(pts
+			(xy 160.02 140.97) (xy 195.58 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69b319bd-6420-4eb9-a724-cc8b4dc32c07")
+	)
+	(wire
+		(pts
+			(xy 160.02 135.89) (xy 195.58 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ce9855e-fc5a-46e1-b121-308aff52795c")
+	)
+	(wire
+		(pts
+			(xy 160.02 130.81) (xy 195.58 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70cb917a-da1b-4455-9cc4-1d0e1b61aa12")
+	)
+	(wire
+		(pts
+			(xy 71.12 146.05) (xy 106.68 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7359f131-2a4e-4c42-97c0-e67d8b96e828")
+	)
+	(wire
+		(pts
+			(xy 71.12 137.16) (xy 106.68 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9dcab399-81b0-4b49-9f41-00cbba33a561")
+	)
+	(wire
+		(pts
+			(xy 71.12 104.775) (xy 106.68 104.775)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a30f6b30-a6f6-4a19-ac5e-2ea4cef5b7f9")
+	)
+	(wire
+		(pts
+			(xy 71.12 151.13) (xy 106.68 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a35350aa-0b7a-4d7f-bdcb-b0997251c582")
+	)
+	(wire
+		(pts
+			(xy 71.12 132.08) (xy 106.68 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b14278c6-6bb1-44c7-b177-50595b6d056d")
+	)
+	(wire
+		(pts
+			(xy 160.02 119.38) (xy 195.58 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3be2ba0-2a6c-4516-9378-d350b555d8e6")
+	)
+	(wire
+		(pts
+			(xy 71.12 97.79) (xy 106.68 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d650540d-1b8e-48a8-a1ef-873c874eedef")
+	)
+	(wire
+		(pts
+			(xy 160.02 107.95) (xy 195.58 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3517590-af3b-4e1e-88e4-6ba97cb14b85")
+	)
+	(wire
+		(pts
+			(xy 160.02 95.885) (xy 195.58 95.885)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e898b4e5-9742-44e8-8523-0f7120b8a503")
+	)
+	(wire
+		(pts
+			(xy 71.12 156.21) (xy 106.68 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eba1ac11-c19e-4a30-853f-0cb636ae0610")
+	)
+	(wire
+		(pts
+			(xy 244.475 66.04) (xy 244.475 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef44e6fe-3e34-464c-a964-7483c7fad003")
+	)
+	(wire
+		(pts
+			(xy 160.02 125.095) (xy 195.58 125.095)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f22cd7fd-459e-4abb-81e2-6e35b95da860")
+	)
+	(wire
+		(pts
+			(xy 160.02 90.17) (xy 195.58 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9c0049d-c01b-4f58-b196-279b9fb77a0b")
+	)
+	(sheet
+		(at 195.58 20.32)
+		(size 71.12 45.72)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "00423750-2533-4625-8f1f-bda7c06241bb")
+		(property "Sheetname" "CM5_GPIO"
+			(at 195.58 17.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "CM5_GPIO.kicad_sch"
+			(at 266.7 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "GPIO4" bidirectional
+			(at 217.805 66.04 270)
+			(uuid "0efc1e0b-d16a-4637-a557-a9578c607fe1")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(pin "GPIO5" bidirectional
+			(at 226.695 66.04 270)
+			(uuid "da66bb3b-b7a8-4cb6-abea-5dca9205af66")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(pin "GPIO17" bidirectional
+			(at 235.585 66.04 270)
+			(uuid "e91da8ac-3183-4526-951a-3dff23220888")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(pin "GPIO27" bidirectional
+			(at 244.475 66.04 270)
+			(uuid "9df0048b-888e-4b3a-a6bd-ae3cb6340c9b")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(pin "USBOTG_ID" bidirectional
+			(at 195.58 36.83 180)
+			(uuid "045ca5a8-7d97-4acd-9453-f0eb3dfcc4fa")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "PhotoNAS"
+				(path "/010e49dd-3007-42ec-bc08-5b92dddf0da3"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 17.78 125.73)
+		(size 53.34 33.02)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "08cbff0b-dec8-5690-8985-c9dcfca90cf1")
+		(property "Sheetname" "Ethernet_USB"
+			(at 17.78 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "Ethernet_USB.kicad_sch"
+			(at 17.78 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB3-1-D_N" bidirectional
+			(at 71.12 132.08 0)
+			(uuid "b76f7103-91b6-47d8-987b-7c00172dc114")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB3-1-D_P" bidirectional
+			(at 71.12 127 0)
+			(uuid "293d7381-3a8c-4f6d-82a1-be0698419833")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB3-1-RX_N" bidirectional
+			(at 71.12 156.21 0)
+			(uuid "2940cd00-db3a-4904-87d0-894d78723802")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB3-1-RX_P" bidirectional
+			(at 71.12 151.13 0)
+			(uuid "1c5e1248-1d67-4148-92df-9bc66b09230c")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB3-1-TX_N" bidirectional
+			(at 71.12 146.05 0)
+			(uuid "95c210fb-0a49-47ae-b890-7fcd42854b39")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB3-1-TX_P" bidirectional
+			(at 71.12 137.16 0)
+			(uuid "3bcf71ec-4bea-4cce-90cf-c9c18b5ca7cb")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "PhotoNAS"
+				(path "/010e49dd-3007-42ec-bc08-5b92dddf0da3"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 106.68 20.32)
+		(size 53.34 138.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7139a756-3e51-4dad-878a-a7b86f18af38")
+		(property "Sheetname" "CM5_Highspeed"
+			(at 106.68 17.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "CM5_Highspeed.kicad_sch"
+			(at 106.68 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "HDMI0_CEC" bidirectional
+			(at 160.02 135.89 0)
+			(uuid "37c2aa5c-0192-4b8e-920a-70f3d509f677")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify right)
+			)
+		)
+		(pin "HDMI0_CK_N" bidirectional
+			(at 160.02 130.81 0)
+			(uuid "a4f7dd2c-0d21-4afd-a2e3-11781aba99d1")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify right)
+			)
+		)
+		(pin "HDMI0_CK_P" bidirectional
+			(at 160.02 125.095 0)
+			(uuid "5073ce4f-8d75-4fc9-8df6-0b0ab662c2c5")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify right)
+			)
+		)
+		(pin "HDMI0_D0_N" bidirectional
+			(at 160.02 119.38 0)
+			(uuid "0834fe5a-70e2-4249-89e6-57f3d3d38a31")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify right)
+			)
+		)
+		(pin "HDMI0_D0_P" bidirectional
+			(at 160.02 113.665 0)
+			(uuid "a9121554-dcfa-49db-b85d-70b015cb444e")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify right)
+			)
+		)
+		(pin "HDMI0_D1_N" bidirectional
+			(at 160.02 107.95 0)
+			(uuid "5d83219e-9b2b-403e-8cf5-fd91eb519444")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify right)
+			)
+		)
+		(pin "HDMI0_D1_P" bidirectional
+			(at 160.02 101.6 0)
+			(uuid "265921df-8e4e-461e-8ba4-bdcf55767187")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify right)
+			)
+		)
+		(pin "HDMI0_D2_N" bidirectional
+			(at 160.02 95.885 0)
+			(uuid "2653f0cf-b671-4727-a7a7-9235ef2f7274")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify right)
+			)
+		)
+		(pin "HDMI0_D2_P" bidirectional
+			(at 160.02 90.17 0)
+			(uuid "4a9daaa3-c3f7-4a14-bf8d-8ceceee4c45e")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify right)
+			)
+		)
+		(pin "HDMI0_HOTPLUG" bidirectional
+			(at 160.02 151.13 0)
+			(uuid "019dc9c8-a376-44b6-b957-585f9fa9f8cd")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify right)
+			)
+		)
+		(pin "HDMI0_SCL" bidirectional
+			(at 160.02 140.97 0)
+			(uuid "65b47d31-9f58-48d1-a8d1-a29fbb01dbc9")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify right)
+			)
+		)
+		(pin "HDMI0_SDA" bidirectional
+			(at 160.02 146.05 0)
+			(uuid "ab5f96c8-e86d-49c7-aa3f-d8041bcc8ad5")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify right)
+			)
+		)
+		(pin "PCIe_PWR_EN" bidirectional
+			(at 106.68 36.83 180)
+			(uuid "87f607ff-15d0-4a3a-9be5-39201e14bea0")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB3-0-D_N" bidirectional
+			(at 106.68 80.645 180)
+			(uuid "e91d2657-6f71-4e1c-b82f-7fbee6c03e9e")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB3-0-D_P" bidirectional
+			(at 106.68 74.93 180)
+			(uuid "f4964993-9982-4ee7-a52e-0857bcc47928")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB3-0-RX_N" bidirectional
+			(at 106.68 104.775 180)
+			(uuid "d3f3a8b4-9ab8-4201-b79f-b252cd43171a")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB3-0-RX_P" bidirectional
+			(at 106.68 97.79 180)
+			(uuid "ed6877ab-448a-4fa8-9c6b-fabcb4981e5c")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB3-0-TX_N" bidirectional
+			(at 106.68 92.075 180)
+			(uuid "ebe07b97-ac44-4942-91b6-865bfff9f257")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB3-0-TX_P" bidirectional
+			(at 106.68 86.36 180)
+			(uuid "2bd67f3d-2f80-401c-9fd5-8314d3020660")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB3-1-D_N" bidirectional
+			(at 106.68 132.08 180)
+			(uuid "1c1fe87a-6ba6-474b-83dc-8e5f26b7377a")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB3-1-D_P" bidirectional
+			(at 106.68 127 180)
+			(uuid "864e84c3-3bdc-40c0-bb7c-cc849efb8350")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB3-1-RX_N" bidirectional
+			(at 106.68 156.21 180)
+			(uuid "17c5123a-4184-4b33-9d5a-23cc192a8b13")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB3-1-RX_P" bidirectional
+			(at 106.68 151.13 180)
+			(uuid "c731ad2c-7b86-45b6-8754-3383fd40d8b2")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB3-1-TX_N" bidirectional
+			(at 106.68 146.05 180)
+			(uuid "d7e5dbfc-bb15-4c37-adbd-9cfc49cce174")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB3-1-TX_P" bidirectional
+			(at 106.68 137.16 180)
+			(uuid "f68179c1-3a73-43e6-9048-e6f44516f3fb")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(pin "USBOTG_ID" bidirectional
+			(at 160.02 36.83 0)
+			(uuid "01855c60-b76d-4b72-95aa-15406ca9b3a3")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "PhotoNAS"
+				(path "/010e49dd-3007-42ec-bc08-5b92dddf0da3"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 195.58 82.55)
+		(size 71.12 76.2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8fed0194-4151-5a9f-87ae-a70f3622d7f7")
+		(property "Sheetname" "Display_Debug"
+			(at 266.7 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify right)
+			)
+		)
+		(property "Sheetfile" "Display_Debug.kicad_sch"
+			(at 195.58 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "GPIO4" bidirectional
+			(at 217.805 82.55 90)
+			(uuid "a9e3b231-841a-406b-8a5b-db2e40613473")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify right)
+			)
+		)
+		(pin "GPIO5" bidirectional
+			(at 226.695 82.55 90)
+			(uuid "f4ac4b43-a7c0-4570-9e5d-0dc9ad75243f")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify right)
+			)
+		)
+		(pin "GPIO17" bidirectional
+			(at 235.585 82.55 90)
+			(uuid "f7bd39eb-9e97-4140-bee6-fa72a0be6af3")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify right)
+			)
+		)
+		(pin "GPIO27" bidirectional
+			(at 244.475 82.55 90)
+			(uuid "0c4bbd02-7f0a-43ea-8c96-66b0975c66a6")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify right)
+			)
+		)
+		(pin "HDMI0_CEC" bidirectional
+			(at 195.58 135.89 180)
+			(uuid "0bb17655-ca40-4b75-adc5-22f791ab3681")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(pin "HDMI0_CK_N" bidirectional
+			(at 195.58 130.81 180)
+			(uuid "59b2dd56-0a83-4fa1-a26e-bfa9c423ebd0")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(pin "HDMI0_CK_P" bidirectional
+			(at 195.58 125.095 180)
+			(uuid "63ee2c98-dc91-40d8-a422-168ef87141de")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(pin "HDMI0_D0_N" bidirectional
+			(at 195.58 119.38 180)
+			(uuid "f83048eb-52e2-4429-b9f0-9179dab40477")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(pin "HDMI0_D0_P" bidirectional
+			(at 195.58 113.665 180)
+			(uuid "44ab23bd-cdd1-4d05-ba5b-9f265bfe49cc")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(pin "HDMI0_D1_N" bidirectional
+			(at 195.58 107.95 180)
+			(uuid "6bcf20ba-fdee-4aa3-81a8-3387b8cd4970")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(pin "HDMI0_D1_P" bidirectional
+			(at 195.58 101.6 180)
+			(uuid "1d57eed6-2880-4fdb-98e6-e2a64657d06a")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(pin "HDMI0_D2_N" bidirectional
+			(at 195.58 95.885 180)
+			(uuid "c98d330a-4aba-4e15-80e4-c3b48a8dd052")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(pin "HDMI0_D2_P" bidirectional
+			(at 195.58 90.17 180)
+			(uuid "b3c318f8-d462-40de-bcb5-4499d33608ca")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(pin "HDMI0_HOTPLUG" bidirectional
+			(at 195.58 151.13 180)
+			(uuid "eb957626-50c8-4cc4-b282-1a631b2cca20")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(pin "HDMI0_SCL" bidirectional
+			(at 195.58 140.97 180)
+			(uuid "4cf0651c-6575-4a2f-8ac4-0ae775fe87a5")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(pin "HDMI0_SDA" bidirectional
+			(at 195.58 146.05 180)
+			(uuid "7464da4f-341b-4d3e-9728-e3fabef945ef")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "PhotoNAS"
+				(path "/010e49dd-3007-42ec-bc08-5b92dddf0da3"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 17.78 20.32)
+		(size 53.34 33.02)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9306b55f-dea6-4a32-84ba-fab4d8065e74")
+		(property "Sheetname" "power"
+			(at 17.78 17.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 17.78 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "PCIe_PWR_EN" bidirectional
+			(at 71.12 36.83 0)
+			(uuid "9870477e-d5a7-47af-b6ba-66ab3df024f6")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "PhotoNAS"
+				(path "/010e49dd-3007-42ec-bc08-5b92dddf0da3"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 17.78 69.85)
+		(size 53.34 39.37)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "97e26d96-4429-5736-92e6-7d650a6b657f")
+		(property "Sheetname" "USB_Host"
+			(at 17.78 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "USB_Host.kicad_sch"
+			(at 17.78 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB3-0-D_N" bidirectional
+			(at 71.12 80.645 0)
+			(uuid "f57925f9-65fe-40f1-b79b-ded74c2d0941")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB3-0-D_P" bidirectional
+			(at 71.12 74.93 0)
+			(uuid "21bbc3c5-56ed-4328-89c6-55e3ccac3a01")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB3-0-RX_N" bidirectional
+			(at 71.12 104.775 0)
+			(uuid "9476f302-9087-4bba-88aa-c3ada5890027")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB3-0-RX_P" bidirectional
+			(at 71.12 97.79 0)
+			(uuid "ecd9210c-3577-43c0-952d-143e4b76ad9c")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB3-0-TX_N" bidirectional
+			(at 71.12 92.075 0)
+			(uuid "4ae8f065-fd73-45bc-a247-bf7b19354d5b")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB3-0-TX_P" bidirectional
+			(at 71.12 86.36 0)
+			(uuid "e6aea17c-2ce5-432e-b2f5-517b183d75fd")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "PhotoNAS"
+				(path "/010e49dd-3007-42ec-bc08-5b92dddf0da3"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

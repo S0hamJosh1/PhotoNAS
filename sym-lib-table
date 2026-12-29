@@ -1,0 +1,7 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "PhotoNAS") (type "KiCad") (uri "${KIPRJMOD}/Library/symbol/PhotoNAS.kicad_sym") (options "") (descr "PhotoNAS connector symbols"))
+	(lib (name "PI7C9X2G304SVAFDEEX") (type "KiCad") (uri "${KIPRJMOD}/Library/symbol/PI7C9X2G304SVAFDEEX.kicad_sym") (options "") (descr ""))
+	(lib (name "CM5IO") (type "KiCad") (uri "${KIPRJMOD}/Library/symbol/CM5IO.kicad_sym") (options "") (descr ""))
+	(lib (name "ROUTER-PI") (type "KiCad") (uri "${KIPRJMOD}/Library/symbol/ROUTER-PI.kicad_sym") (options "") (descr "RouterPi USB Ethernet"))
+)
